@@ -1,0 +1,2 @@
+-keep class com.riya.assistant.** { *; }
+-dontwarn org.json.**
